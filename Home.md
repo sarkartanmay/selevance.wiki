@@ -1,1 +1,4 @@
-Welcome to the selevance - the open source Functional Testing framework based on Selenium.
+Welcome to the selevance [**sel**enium + ad**vance**] - 
+the open source Functional Testing framework based on Selenium.
+
+
