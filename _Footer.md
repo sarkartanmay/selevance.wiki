@@ -1,1 +1,1 @@
-Copyright © 2015
+Copyright © 2015 [Tanmay Sarkar](https://github.com/sarkartanmay) | [Home](https://github.com/sarkartanmay/selevance/wiki)
