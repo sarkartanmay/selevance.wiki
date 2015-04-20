@@ -2,7 +2,7 @@ Welcome to the **selevance** [**sele**_nium_ + _ad_**vance**] -- <br/>
 the open source Functional Testing framework based on Selenium and TestNG.
 
 Important Documents - 
-* [Latest Release](https://github.com/sarkartanmay/selevance/releases/tag/v1.0.0)
+* [Latest Release](https://github.com/sarkartanmay/selevance/releases/latest)
 * [Installation](https://github.com/sarkartanmay/selevance/wiki/Installation-with-Maven)
 * [Browser Setup With Property File or VM Args](https://github.com/sarkartanmay/selevance/wiki/Browser)
 * Test Data Reader 
