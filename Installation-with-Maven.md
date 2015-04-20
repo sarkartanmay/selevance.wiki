@@ -1,4 +1,4 @@
-Install selevance in maven.
+**Install selevance in maven.**
 
 To install selevance to your maven repository , you need to follow the steps  -
 
