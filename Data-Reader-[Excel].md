@@ -7,8 +7,8 @@ We need to put our excel file in the following folder path (src\test\resources\d
 
 Now before our test method we need to provide the following annotation<br/>
 
-`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "EXCEL")
- @SELEVANCEDATA(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2")`
+`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "EXCEL")`<br/>
+`@SELEVANCEDATA(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2")`
 
 Where we need to mention file location and sheet name.
 
@@ -20,8 +20,8 @@ The testcase will itarate 4 time with the above 4sets of data assuming 1st row i
 
 If we want to use specific row (which should be marked as yes in the begining) then we need to use the following annotation –<br/>
 
-`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "EXCEL")
- @SELEVANCEDATA(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2",format ="FIRSTYES")`
+`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "EXCEL")`<br/>
+`@SELEVANCEDATA(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2",format ="FIRSTYES")`
 
 The extra parameter is `format=“FIRSTYES”`
 And the sample excel will looks like – 
