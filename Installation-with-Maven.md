@@ -8,6 +8,6 @@ mvn install:install-file -Dfile=D:\tan\selevance-v1.0.0.jar -DgroupId=org.openqa
 
 ![Selevance Installation via maven](http://lh5.googleusercontent.com/-ODMSWwi76zY/VTRjRRig7WI/AAAAAAAABTg/HHW1V4G4MDE/w628-h322-no/mvn.jpg)
 
-Now your local maven repository have selevance framwork.
+Now your local maven repository has selevance framwork.
 
 Enjoy.
