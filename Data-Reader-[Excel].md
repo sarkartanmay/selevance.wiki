@@ -30,7 +30,7 @@ And the sample excel will looks like –
 
 After executing the set we will get this type of output in TestNG
 
-![TestNG Result](http://lh6.googleusercontent.com/-E1TBPwGgEJU/VTT33WsSIUI/AAAAAAAABUY/Mb8KFLX00Go/w701-h239-no/image4.png)
+![TestNG Result](http://lh5.googleusercontent.com/-z4PUiTMuJps/VTUG8DP2qlI/AAAAAAAABVQ/V-5Vorck8s8/w701-h142-no/im.png)
 
 Note : No need to worry about “xlsx” and “xls” format. The parameter should be same for both file. You just need to provide proper extension on “file” parameter. The framework will automatically handle the file format.
 Like for "xlsx" :- `file = "src/test/resources/data/data1.xlsx"` and for "xls" :- file = `"src/test/resources/data/data1.xls"`
