@@ -7,6 +7,7 @@ Important Documents -
 * [Browser Setup With Property File or VM Args](https://github.com/sarkartanmay/selevance/wiki/Browser)
 * Test Data Reader 
        * [Excel Reader](https://github.com/sarkartanmay/selevance/wiki/Data-Reader-%5BExcel%5D)
+       * [XML Reader](https://github.com/sarkartanmay/selevance/wiki/Data-Reader-%5BXML%5D)
 
 
 
