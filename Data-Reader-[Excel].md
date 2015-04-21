@@ -7,7 +7,7 @@ We need to put our excel file in the following folder path (src\test\resources\d
 
 Now before our test method we need to provide the following annotation<br/>
 
-`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "EXCEL")`<br/>
+`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "STANDARD")`<br/>
 `@SELEVANCEDATA(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2")`
 
 Where we need to mention file location and sheet name.
@@ -20,7 +20,7 @@ The testcase will itarate 4 time with the above 4sets of data assuming 1st row i
 
 If we want to use specific row (which should be marked as yes in the begining) then we need to use the following annotation –<br/>
 
-`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "EXCEL")`<br/>
+`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "STANDARD")`<br/>
 `@SELEVANCEDATA(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2",format ="FIRSTYES")`
 
 The extra parameter is `format=“FIRSTYES”`
@@ -33,4 +33,4 @@ After executing the set we will get this type of output in TestNG
 ![TestNG Result](http://lh5.googleusercontent.com/-z4PUiTMuJps/VTUG8DP2qlI/AAAAAAAABVQ/V-5Vorck8s8/w701-h142-no/im.png)
 
 Note : No need to worry about “xlsx” and “xls” format. The parameter should be same for both file. You just need to provide proper extension on “file” parameter. The framework will automatically handle the file format.
-Like for "xlsx" :- `file = "src/test/resources/data/data1.xlsx"` and for "xls" :- file = `"src/test/resources/data/data1.xls"`
+Like for "xlsx" :- `file = "src/test/resources/data/data1.xlsx"` and for "xls" :- `file = "src/test/resources/data/data1.xls"`
