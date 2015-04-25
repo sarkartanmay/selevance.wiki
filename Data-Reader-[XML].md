@@ -1,10 +1,10 @@
 Reading TestData [ XML File] –
-We need to put our excel file in the following folder path (src\test\resources\data)
+We need to put our xml file in the following folder path (src\test\resources\data)
 
 ![Folder](http://lh4.googleusercontent.com/-oJba0LqBndU/VTZ-_PS4mmI/AAAAAAAABWg/TecZ2_Upiao/w211-h239-no/image1.png)
 
-Now before our test method we need to provide the following annotation
-`@Test(description = "Sample Description",dataProviderClass= DataReader.class,dataProvider= "STANDARD")`<br/>
+Now before our test method we need to provide the following annotation<br/>
+`@Test(description = "Sample Test case with XML Test data",dataProviderClass= DataReader.class,dataProvider= "STANDARD")`<br/>
 `@SELEVANCEDATA(file = "src/test/resources/data/data1.xml")`
 
 Where we need to mention file location.
