@@ -6,7 +6,7 @@ The folder structure for default “config.property” file must be – “src\t
 
 ### Run with Default Browser
 We can use the following browser to execute our test (Firefox,InternetExplorer,ANDROIDFF).
-The declaration should be like – 
+The declaration should be like – <br/>
 `#------------------ Use Browser ---------------------`<br/>
 `browser=Firefox`<br/>
 `#browser=InternetExplorer`<br/>
