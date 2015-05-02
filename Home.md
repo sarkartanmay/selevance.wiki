@@ -8,7 +8,7 @@ the open source Functional Testing framework based on Selenium and TestNG.
 <tr>
 </td>
 <td width="140px">
-<a href="https://github.com/sarkartanmay/selevance/releases/tag/v2.1.1" target="_blank">
+<a href="https://github.com/sarkartanmay/selevance/releases/latest" target="_blank">
 <img width="96px" height="96px" title="Latest Release" src="http://lh4.googleusercontent.com/-ChL8R7II1oY/VUTbmBuq82I/AAAAAAAABcw/OMuqBF1vpDY/w360-h270-no/release-logo.png">
 <div>Latest Release</div>
 </a>
