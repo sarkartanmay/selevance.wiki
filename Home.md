@@ -12,6 +12,7 @@ Important Documents -
        * [JSON Reader](https://github.com/sarkartanmay/selevance/wiki/Data-Reader-%5BJSON%5D)
        * [MySql Reader](https://github.com/sarkartanmay/selevance/wiki/Data-Reader-%5BMySql%5D)
        * [CouchDB Reader](https://github.com/sarkartanmay/selevance/wiki/Data-Reader-%5BCouchDB%5D)
+       * [Google SpreadSheet Reader](https://github.com/sarkartanmay/selevance/wiki/Data-Reader-%5BGoogle-SpreadSheet%5D)
 
 
 
