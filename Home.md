@@ -3,7 +3,7 @@ the open source Functional Testing framework based on Selenium and TestNG.
 
 Important Documents - 
 * [Latest Release](https://github.com/sarkartanmay/selevance/releases/latest)
-* [Installation](https://github.com/sarkartanmay/selevance/wiki/Installation-with-Maven)
+* [Installation](https://github.com/sarkartanmay/selevance/wiki/Installation)
 * [Browser Setup With Property File or VM Args](https://github.com/sarkartanmay/selevance/wiki/Browser)
 * Test Data Reader 
 
