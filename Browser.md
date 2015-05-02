@@ -80,5 +80,6 @@ protected String globalConfig;
 And in @Test we need to pass the parameter in “Plus” like – <br/>
 `Plus plus = new Plus(globalConfig);`
 
-And the result should be looks like – 
+And the result should be looks like – <br/>
+
 [TestNG Result](http://lh6.googleusercontent.com/-f56xGMbl4FA/VTUIkO_AXfI/AAAAAAAABV0/PrPzmjXNUaA/w701-h239-no/image3.png)
