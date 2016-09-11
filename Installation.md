@@ -1,15 +1,12 @@
 ## Install selevance from [JitPack](https://jitpack.io/#sarkartanmay/selevance)
-1. Add the jitpack repository in your pom.xml - 
-
+1. Add the **jitpack repository** in your pom.xml - <br/>
 `<repositories>`<br/>
     &emsp;&emsp;`<repository>`<br/>
     &emsp;&emsp;&emsp;&emsp;`<id>jitpack.io</id>`<br/>
     &emsp;&emsp;&emsp;&emsp;`<url>https://jitpack.io</url>`<br/>
     &emsp;&emsp;`</repository>`<br/>
 `</repositories>`<br/>
-
-2. Add the dependency
-
+3. Add the **dependency**<br/>
 `<dependency>`<br/>
     &emsp;&emsp;`<groupId>com.github.sarkartanmay</groupId>`<br/>
     &emsp;&emsp;`<artifactId>selevance</artifactId>`<br/>
