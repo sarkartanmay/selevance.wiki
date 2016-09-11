@@ -7,7 +7,7 @@ We need to put our excel file in the following folder path (src\test\resources\d
 
 Now before our test method we need to provide the following annotation<br/>
 
-`@Test(description = "Sample Test case with CSV Test data", dataProviderClass= TestData.class, dataProvider = "STANDARD" )`<br/>
+`@Test(description = "Sample Test case with XLSX Test data", dataProviderClass= TestData.class, dataProvider = "STANDARD" )`<br/>
 `@SelevanceBasic(file = "src/test/resources/data/data1.xlsx",sheet ="Sheet2")`
 
 Where we need to mention file location and sheet name.
